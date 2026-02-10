@@ -1,0 +1,17 @@
+spring:
+    application:
+        name: gamefy
+    jpa:
+        hibernate:
+            ddl-auto: update
+    datasource:
+        url: ${DATABASE_URL}
+        username: ${DATABASE_USERNAME}
+        password: ${DATABASE_PASSWORD}
+        driver-class-name: ${DATABASE_DRIVER}
+    server:
+        port: ${SERVER_PORT}
+    mvc:
+        apiversion:
+            user:
+                header: apiVersion
